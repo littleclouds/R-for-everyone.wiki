@@ -279,46 +279,40 @@ my_function <- function(VARIABLE_NAME){
 
 
 
+## to arrange the data in increasing order
 `library(dslabs)`
 `data("murders")`
 `death <- murders$total`
 `x <- c(21,5,4,6,89,12,21)`
-
-## to arrange the data in increasing order
 `sort(murders$total)`
 `sort(x)`
 
-##to get the index oof sorted result
+## to get the index oof sorted result
 `inex <- order(death)`
 `death[inex]`
 `order(death)`
 `index <- order(x)`
 `x[index]`
 `order(x)`
-
-##shows which state has maximum killing
+## shows which state has maximum killing
 `murders$state`
 `murders$abb`
 `index <- order(murders$total)`
 `murders$abb[index]`
 
-##max shows the max value in that coulmn
+## max shows the max value in that coulmn
 `max(murders$total)`
-
-##which max shows the cindex at max is present
+## which max shows the cindex at max is present
 `i_max <- which.max(murders$total)`
-
-##shows state at the max index
+## shows state at the max index
 `murders$state[i_max]`
 
-##to get the index in which data will be stored
+## to get the index in which data will be stored
 rank(x)
 `x <- c(88,100,83,92,94)`
-
-##high to low
+## high to low
 `rank(x)`
-
-##low to high
+## low to high
 `rank(-x)`
 
 
@@ -327,16 +321,14 @@ rank(x)
   `x <- 1:n`
   `sum(x)`
 `}`
-
 ## simple for loop
 `for(i in 1:5){`
   `print(i)`
 `}`
-`print(i) `
-## i will store only the final value after loop
+`print(i) ` #i will store only the final value after loop
 
 `m<-100`
-`s_n <- vector(length = m) #creating empty vector`
+`s_n <- vector(length = m)  #creating empty vector`
 `for(n in 1:m){`
   `s_n[n] <- compute_sum(n)`
 `}`
@@ -345,7 +337,6 @@ rank(x)
 `n<- 1:m`
 `plot(n,s_n)`
 `lines(n,n*(n+1)/2)`
-
 `for (i in 1:15) {`
   `if(i>10){`
     `print(i)`
